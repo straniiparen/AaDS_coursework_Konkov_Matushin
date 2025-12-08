@@ -1,6 +1,6 @@
-from solutions.OptimizedBruteForce import solve_sudoku_dlx
+from solutions.OptimizedBruteForce import brute_force_sudoku_but_smarter
 from solutions.BruteForceSudoku import brute_force_sudoku
-from solutions.DLXSudoku import brute_force_sudoku_but_smarter
+from solutions.DLXSudoku import solve_sudoku_dlx
 
 
 print("Введите судоку построчно, 0 это пустая клетка")
